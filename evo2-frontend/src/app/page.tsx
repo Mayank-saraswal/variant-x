@@ -149,16 +149,21 @@ export default function HomePage() {
     <div className="min-h-screen bg-[#e9eeea]">
       <header className="border-b border-[#3c4f3d]/10 bg-white">
         <div className="container mx-auto px-6 py-4">
-          <div className="flex items-center gap-3">
-            <div className="relative">
-              <h1 className="text-xl font-light tracking-wide text-[#3c4f3d]">
-                <span className="font-normal">Variant </span>
-                <span className="text-[#de8246]">X</span>
-              </h1>
-              <div className="absolute -bottom-1 left-0 h-[2px] w-12 bg-[#de8246]"></div>
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-3">
+              <div className="relative">
+                <h1 className="text-xl font-light tracking-wide text-[#3c4f3d]">
+                  <span className="font-normal">Variant </span>
+                  <span className="text-[#de8246]">X</span>
+                </h1>
+                <div className="absolute -bottom-1 left-0 h-[2px] w-12 bg-[#de8246]"></div>
+              </div>
+              <span className="text-sm font-light text-[#3c4f3d]/70">
+                Variant Analysis
+              </span>
             </div>
-            <span className="text-sm font-light text-[#3c4f3d]/70">
-              Variant Analysis
+            <span className="text-xs font-semibold text-black">
+              Created By Mayank
             </span>
           </div>
         </div>
